@@ -518,7 +518,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           {
             label: "Objetivo / Escala",
             value:
-              "subir de ~R$ 4.750/mês para R$ 5.500–6.500/mês se o Q1 fechar com custo por conversão ≤ R$ 30 e vendas registradas no Kommo com origem.",
+              "subir de R$ 3.500–4.000/mês (Q1) para R$ 4.000–4.500/mês se o Q1 fechar com custo por conversão ≤ R$ 30 e vendas registradas no Kommo com origem.",
             highlight: true,
           },
           {
@@ -528,7 +528,7 @@ export const q1CampaignsSchedule: MonthQuadrantPlan[] = [
           {
             label: "Projeção",
             value:
-              "calibrada pelo custo por conversão, pela taxa de qualificação e pelas vendas registradas no período anterior.",
+              "220–280 conversões/mês com custo ≤ R$ 30, calibrada pela taxa de qualificação e pelas vendas registradas no Q1.",
           },
         ],
       },

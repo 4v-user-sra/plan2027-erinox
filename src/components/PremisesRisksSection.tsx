@@ -1,9 +1,9 @@
 import { premisesAndRisksData } from '../data';
 import { FadeIn } from './FadeIn';
-import { ShieldAlert, AlertTriangle } from 'lucide-react';
+import { ShieldAlert } from 'lucide-react';
 
 export function PremisesRisksSection() {
-  const { clientSide, agencySide, mainRisks } = premisesAndRisksData;
+  const { clientSide, agencySide } = premisesAndRisksData;
 
   return (
     <section
@@ -20,7 +20,7 @@ export function PremisesRisksSection() {
           </p>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
           <FadeIn
             delay={0.06}
             className="bg-brand-black/92 border border-brand-gold/30 rounded-[14px] p-7 md:p-8"
@@ -64,27 +64,6 @@ export function PremisesRisksSection() {
           </FadeIn>
         </div>
 
-        <FadeIn delay={0.16}>
-          <div className="bg-brand-black/92 border border-brand-gold/25 rounded-[14px] p-6 md:p-7">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold mb-4">
-              <AlertTriangle className="w-4 h-4 text-brand-gold" />
-              <span>Riscos Principais &amp; Pontos de Atenção</span>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 text-xs sm:text-sm text-brand-ivory/85">
-              {mainRisks.map((risk, idx) => (
-                <div key={risk.title} className="pt-3 border-t border-brand-gold/15">
-                  <span className="font-mono text-[11px] font-bold text-brand-gold block mb-1">
-                    0{idx + 1}
-                  </span>
-                  <p className="leading-snug">
-                    <strong className="text-brand-ivory font-semibold">{risk.title}</strong>{' '}
-                    <span className="text-brand-ivory/75">{risk.description}</span>
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </FadeIn>
       </div>
     </section>
   );

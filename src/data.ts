@@ -675,7 +675,7 @@ export const deliveriesTableData = {
     },
     {
       when: "Maio · a partir de 01/05",
-      what: "Kit Hamburgueria (teste) e Cozinha Completa para estados BR.",
+      what: "Campanha Refeitórios, Hospitais & Cozinhas Centrais no ar (LP institucional + Google Search para caldeirões 300–500L e linha inox 304, com negativas de licitação).",
       who: "V4 + Robson",
     },
     {
